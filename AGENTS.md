@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Acaso architecture
+- Demo data lives in `src/lib/store.tsx` (React context + localStorage); each action mirrors a future Supabase call — why: hackathon MVP, swap to Cloud later without touching screens.
+- Purchase/publish rules live only in `src/lib/eligibility.ts`, tested in `src/test/eligibility.test.ts` — why: one source of truth for marketplace rules.
+- Assistant logic sits behind `askAssistant()` in `src/lib/assistant.ts` — why: replace with an AI Gateway server function keeping the same shape.
+- Shared UI in `src/components/acaso/ui.tsx`; screens are mobile-width (max 440px).
