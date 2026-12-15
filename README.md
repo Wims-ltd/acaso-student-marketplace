@@ -1,131 +1,74 @@
-# Acaso Student Marketplace
+You and I can make this work.
 
-Build a complete mobile application MVP for **Acaso**, a student-exclusive second-hand marketplace.
+Acaso is a student marketplace that connects university students who want to buy or sell products. Students can discover products listed by other students, including both new and used items, within their university community.
+University students often struggle to find affordable products within their campus communities. At the same time, other students have products they want to sell but lack a convenient way to reach potential buyers.
+Acaso provides a dedicated marketplace where students can list products, discover available items, and connect with other students looking to buy.
+Acaso's initial target market is students of the University of Calabar, with plans to expand to other universities.
+- Student-focused marketplace.
+- Product discovery and browsing.
+- Product listings for new and used items.
+- Product details and descriptions.
+- Shopping cart and order flow.
+- Student profiles.
+- Institution-based marketplace experience.
+- Academic-level marketplace access concept.
+- AI-assisted shopping experience.
+- React
+- TypeScript
+- TanStack Router
+- Vite
+- Tailwind CSS
+- Bun
+- Lucide React
+- Lovable
+Acaso currently has a functional MVP prepared for demonstration.
 
-I am providing one image of my existing Acaso home-page design. Use it as the primary visual reference for the entire application.
-
-### DESIGN INSTRUCTIONS
-* Reproduce the design language of the reference image.
-* Maintain its green and white colour palette.
-* Use Poppins typography.
-* Maintain consistent spacing, rounded corners, buttons and icon styles.
-* Extend the same visual identity across every screen.
-* Do not redesign the reference screen or introduce a different design style.
-
-### CREATE THESE SCREENS
-
-**1. Welcome and Authentication**
-* Welcome screen.
-* Student registration.
-* Login.
-* Forgot password.
-
-**2. Student Onboarding**
-* Full name.
-* Email.
-* Institution.
-* Course of study.
-* Academic level (100–500).
-* Student verification status.
-
-**3. Home and Product Discovery**
-* Personalised greeting.
-* Search bar.
-* Product categories.
-* Recommended products.
-* Two-column product grid.
-* Product images, names, prices and conditions.
-* Notifications.
-* Bottom navigation: Home, Profile, Orders and Cart.
-
-**4. Product Details**
-* Product images.
-* Product description.
-* Price in Nigerian Naira.
-* Product condition.
-* Seller information.
-* Institution and academic-level eligibility.
-* Add to Cart and Buy buttons.
-
-**5. Create Product Listing**
-* Upload product image.
-* Product name.
-* Description.
-* Category.
-* Price.
-* Condition.
-* Intended academic level.
-* Institution availability.
-* Publish listing button.
-
-Only verified students can publish listings.
-
-**6. Cart and Orders**
-* Cart items.
-* Quantity and order summary.
-* Simulated checkout.
-* Order confirmation.
-* Order history and status.
-
-**7. AI Shopping Assistant**
-* Conversational chat interface.
-* Product discovery through natural-language questions.
-* Product recommendation cards.
-* Prepare for future AI integration.
-
-**8. Student Profile**
-* Student information.
-* Institution.
-* Academic level.
-* Listed products.
-* Orders.
-* Account settings.
-
-### CORE MARKETPLACE RULES
-
-Implement the following purchase restrictions:
-
-* Students can purchase from their own institution by default.
-* Cross-institution purchases are restricted unless the seller selects All Institutions.
-* Academic-level restrictions must be respected.
-* Display an explanation when a student is not eligible to purchase an item.
-* Unverified students cannot publish listings.
-
-### MVP FUNCTIONALITY
-
-Prioritise working navigation, product browsing, product details, sample student accounts, listing creation, cart interactions and purchase eligibility checks.
-
-Use realistic sample products and student data where necessary.
-
-Prepare the application for Supabase authentication, database and storage integration.
-
-### IMPORTANT
-
-This is a hackathon MVP, not a fully developed commercial application.
-
-Prioritise functional demonstrations over unnecessary features.
-
-Build all requested screens using reusable components and a consistent design system.
-
-Do not spend time on advanced animations, complex payment integrations or features outside the MVP scope.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/b4935c4b-aa71-4b5d-bd11-a2fc26ffeb98).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+The current demo uses sample data and a simulated checkout experience. Backend services, database integration, authentication infrastructure, and live payment processing are planned for future development.
+Acaso generates revenue by charging a 6.7% commission on every successful transaction completed through the platform.
+Acaso was developed during the Calabar Build Hackathon 2026. The work covered product conceptualisation, interface design, MVP development, and preparation of the application for demonstration.
+- Developed the Acaso student marketplace concept and defined its core purpose.
+- Established the initial target market as students of the University of Calabar.
+- Defined the marketplace vision and business model.
+- Designed the application's interface using Figma as a visual reference.
+- Built the MVP using Lovable.
+- Developed the application as a React and TypeScript web application.
+- Implemented the marketplace home page for browsing products.
+- Created the product discovery and browsing experience.
+- Implemented product listings for new and used items.
+- Developed product information and product detail views.
+- Implemented the shopping cart and order flow.
+- Added student account and profile interfaces.
+- Incorporated institution-based marketplace requirements.
+- Incorporated academic-level access requirements into the marketplace concept.
+- Added an AI-assisted shopping experience to the product concept.
+- Implemented a simulated checkout experience for demonstration.
+- Connected the project to GitHub for source-code management.
+- Prepared project documentation and the README for submission.
+The MVP is available for demonstration. Checkout is simulated, and the current version uses sample data rather than a fully integrated production backend.
+- Node.js
+- npm
+Clone the repository:
+```
+git clone https://github.com/Wims-ltd/acaso-student-marketplace.git
+```
+Navigate into the project:
+```
+cd acaso-student-marketplace
+```
+Install dependencies:
+```
+npm install
+```
+Start the development server:
+```
 npm run dev
 ```
+- Lovable: AI-assisted application development.
+- ChatGPT: Product planning, development guidance, and project documentation.
+Project: Acaso
+
+Team Members:
+- Williams Kulo
+To build a student community where what one student no longer needs can become exactly what another student is looking for.
+
+Acaso — You and I can make this work.
