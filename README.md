@@ -1,4 +1,4 @@
-## Acaso — Student Marketplace
+# Acaso — Student Marketplace
 
 Creating student economy
 
