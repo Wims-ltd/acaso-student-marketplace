@@ -71,6 +71,8 @@ Project: Acaso
 
 Team Members:
 - Williams Kulo
+
+Vision
 To build a student community where what one student no longer needs can become exactly what another student is looking for.
 
 Acaso — You and I can make this work.
