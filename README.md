@@ -1,4 +1,5 @@
-You and I can make this work.
+Acaso — Student Marketplace
+Creating student economy
 
 Acaso is a student marketplace that connects university students who want to buy or sell products. Students can discover products listed by other students, including both new and used items, within their university community.
 University students often struggle to find affordable products within their campus communities. At the same time, other students have products they want to sell but lack a convenient way to reach potential buyers.
